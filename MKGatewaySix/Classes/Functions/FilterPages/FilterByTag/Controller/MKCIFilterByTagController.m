@@ -23,7 +23,7 @@
 #import "MKCustomUIAdopter.h"
 #import "MKTableSectionLineHeader.h"
 
-#import "MKCIFilterEditSectionHeaderView.h"
+#import "MKFilterEditSectionHeaderView.h"
 
 #import "MKCIFilterByTagModel.h"
 
@@ -31,7 +31,7 @@
 UITableViewDataSource,
 mk_textSwitchCellDelegate,
 MKTextFieldCellDelegate,
-MKCIFilterEditSectionHeaderViewDelegate>
+MKFilterEditSectionHeaderViewDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 
@@ -82,10 +82,10 @@ MKCIFilterEditSectionHeaderViewDelegate>
 
 - (UIView *)tableView:(UITableView *)tableView viewForHeaderInSection:(NSInteger)section {
     if (section == 2) {
-        MKCIFilterEditSectionHeaderViewModel *headerModel = [[MKCIFilterEditSectionHeaderViewModel alloc] init];
+        MKFilterEditSectionHeaderViewModel *headerModel = [[MKFilterEditSectionHeaderViewModel alloc] init];
         headerModel.index = 0;
         headerModel.msg = @"Tag ID";
-        MKCIFilterEditSectionHeaderView *headerView = [MKCIFilterEditSectionHeaderView initHeaderViewWithTableView:tableView];
+        MKFilterEditSectionHeaderView *headerView = [MKFilterEditSectionHeaderView initHeaderViewWithTableView:tableView];
         headerView.dataModel = headerModel;
         headerView.delegate = self;
         return headerView;
@@ -172,11 +172,11 @@ MKCIFilterEditSectionHeaderViewDelegate>
     cellModel.textFieldValue = value;
 }
 
-#pragma  mark - MKCIFilterEditSectionHeaderViewDelegate
+#pragma  mark - MKFilterEditSectionHeaderViewDelegate
 
 /// 加号点击事件
 /// @param index 所在index
-- (void)mk_ci_filterEditSectionHeaderView_addButtonPressed:(NSInteger)index {
+- (void)mk_filterEditSectionHeaderView_addButtonPressed:(NSInteger)index {
     if (self.section2List.count >= 10) {
         [self.view showCentralToast:@"You can set up to 10 filters!"];
         return;
@@ -194,7 +194,7 @@ MKCIFilterEditSectionHeaderViewDelegate>
 
 /// 减号点击事件
 /// @param index 所在index
-- (void)mk_ci_filterEditSectionHeaderView_subButtonPressed:(NSInteger)index {
+- (void)mk_filterEditSectionHeaderView_subButtonPressed:(NSInteger)index {
     if (self.section2List.count == 0) {
         return;
     }

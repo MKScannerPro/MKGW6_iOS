@@ -1,12 +1,12 @@
 //
-//  MKCIFilterBeaconCell.m
-//  MKGatewaySix_Example
+//  MKFilterBeaconCell.m
+//  MKCustomUIModule_Example
 //
-//  Created by aa on 2023/11/15..
-//  Copyright © 2023 aadyx2007@163.com. All rights reserved.
+//  Created by aa on 2024/1/9.
+//  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKCIFilterBeaconCell.h"
+#import "MKFilterBeaconCell.h"
 
 #import "Masonry.h"
 
@@ -15,10 +15,10 @@
 #import "MKTextField.h"
 #import "MKCustomUIAdopter.h"
 
-@implementation MKCIFilterBeaconCellModel
+@implementation MKFilterBeaconCellModel
 @end
 
-@interface MKCIFilterBeaconCell ()
+@interface MKFilterBeaconCell ()
 
 @property (nonatomic, strong)UILabel *msgLabel;
 
@@ -34,12 +34,12 @@
 
 @end
 
-@implementation MKCIFilterBeaconCell
+@implementation MKFilterBeaconCell
 
-+ (MKCIFilterBeaconCell *)initCellWithTableView:(UITableView *)tableView {
-    MKCIFilterBeaconCell *cell = [tableView dequeueReusableCellWithIdentifier:@"MKCIFilterBeaconCellIdenty"];
++ (MKFilterBeaconCell *)initCellWithTableView:(UITableView *)tableView {
+    MKFilterBeaconCell *cell = [tableView dequeueReusableCellWithIdentifier:@"MKFilterBeaconCellIdenty"];
     if (!cell) {
-        cell = [[MKCIFilterBeaconCell alloc] initWithStyle:UITableViewCellStyleDefault reuseIdentifier:@"MKCIFilterBeaconCellIdenty"];
+        cell = [[MKFilterBeaconCell alloc] initWithStyle:UITableViewCellStyleDefault reuseIdentifier:@"MKFilterBeaconCellIdenty"];
     }
     return cell;
 }
@@ -97,10 +97,10 @@
 }
 
 #pragma mark - setter
-- (void)setDataModel:(MKCIFilterBeaconCellModel *)dataModel {
+- (void)setDataModel:(MKFilterBeaconCellModel *)dataModel {
     _dataModel = nil;
     _dataModel = dataModel;
-    if (!_dataModel || ![_dataModel isKindOfClass:MKCIFilterBeaconCellModel.class]) {
+    if (!_dataModel || ![_dataModel isKindOfClass:MKFilterBeaconCellModel.class]) {
         return;
     }
     self.msgLabel.text = SafeStr(_dataModel.msg);
@@ -132,8 +132,8 @@
         @weakify(self);
         _minTextField.textChangedBlock = ^(NSString * _Nonnull text) {
             @strongify(self);
-            if ([self.delegate respondsToSelector:@selector(mk_ci_beaconMinValueChanged:index:)]) {
-                [self.delegate mk_ci_beaconMinValueChanged:text index:self.dataModel.index];
+            if ([self.delegate respondsToSelector:@selector(mk_beaconMinValueChanged:index:)]) {
+                [self.delegate mk_beaconMinValueChanged:text index:self.dataModel.index];
             }
         };
     }
@@ -163,8 +163,8 @@
         @weakify(self);
         _maxTextField.textChangedBlock = ^(NSString * _Nonnull text) {
             @strongify(self);
-            if ([self.delegate respondsToSelector:@selector(mk_ci_beaconMaxValueChanged:index:)]) {
-                [self.delegate mk_ci_beaconMaxValueChanged:text index:self.dataModel.index];
+            if ([self.delegate respondsToSelector:@selector(mk_beaconMaxValueChanged:index:)]) {
+                [self.delegate mk_beaconMaxValueChanged:text index:self.dataModel.index];
             }
         };
     }

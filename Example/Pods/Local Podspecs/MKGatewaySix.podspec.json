@@ -124,27 +124,6 @@
               "source_files": "MKGatewaySix/Classes/Expand/View/AlertView/**"
             },
             {
-              "name": "FilterCell",
-              "subspecs": [
-                {
-                  "name": "FilterBeaconCell",
-                  "source_files": "MKGatewaySix/Classes/Expand/View/FilterCell/FilterBeaconCell/**"
-                },
-                {
-                  "name": "FilterByRawDataCell",
-                  "source_files": "MKGatewaySix/Classes/Expand/View/FilterCell/FilterByRawDataCell/**"
-                },
-                {
-                  "name": "FilterEditSectionHeaderView",
-                  "source_files": "MKGatewaySix/Classes/Expand/View/FilterCell/FilterEditSectionHeaderView/**"
-                },
-                {
-                  "name": "FilterNormalTextFieldCell",
-                  "source_files": "MKGatewaySix/Classes/Expand/View/FilterCell/FilterNormalTextFieldCell/**"
-                }
-              ]
-            },
-            {
               "name": "UserCredentialsView",
               "source_files": "MKGatewaySix/Classes/Expand/View/UserCredentialsView/**"
             }

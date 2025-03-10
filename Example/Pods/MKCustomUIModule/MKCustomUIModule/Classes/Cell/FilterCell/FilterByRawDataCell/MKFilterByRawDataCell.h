@@ -1,16 +1,16 @@
 //
-//  MKCIFilterByRawDataCell.h
-//  MKGatewaySix_Example
+//  MKFilterByRawDataCell.h
+//  MKCustomUIModule_Example
 //
-//  Created by aa on 2023/11/15.
-//  Copyright © 2023 aadyx2007@163.com. All rights reserved.
+//  Created by aa on 2024/1/9.
+//  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
 #import <MKBaseModuleLibrary/MKBaseCell.h>
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKCIFilterByRawDataCellModel : NSObject
+@interface MKFilterByRawDataCellModel : NSObject
 
 /// 当前cell所在index
 @property (nonatomic, assign)NSInteger index;
@@ -48,32 +48,32 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-typedef NS_ENUM(NSInteger, mk_ci_filterRawAdvDataTextType) {
-    mk_ci_filterRawAdvDataTextTypeDataType,            //过滤类型输入框内容发生改变
-    mk_ci_filterRawAdvDataTextTypeMinIndex,            //开始过滤的Byte索引输入框发生改变
-    mk_ci_filterRawAdvDataTextTypeMaxIndex,            //截止过滤的Byte索引输入框发生改变
-    mk_ci_filterRawAdvDataTextTypeRawDataType,         //过滤内容输入框发生改变
+typedef NS_ENUM(NSInteger, mk_filterByRawDataTextType) {
+    mk_filterByRawDataTextTypeDataType,            //过滤类型输入框内容发生改变
+    mk_filterByRawDataTextTypeMinIndex,            //开始过滤的Byte索引输入框发生改变
+    mk_filterByRawDataTextTypeMaxIndex,            //截止过滤的Byte索引输入框发生改变
+    mk_filterByRawDataTextTypeRawDataType,         //过滤内容输入框发生改变
 };
 
-@protocol MKCIFilterByRawDataCellDelegate <NSObject>
+@protocol MKFilterByRawDataCellDelegate <NSObject>
 
 /// 输入框内容发生改变
 /// @param textType 哪个输入框发生改变了
 /// @param index 当前cell所在的row
 /// @param textValue 当前textField内容
-- (void)ci_rawFilterDataChanged:(mk_ci_filterRawAdvDataTextType)textType
+- (void)mk_rawFilterDataChanged:(mk_filterByRawDataTextType)textType
                           index:(NSInteger)index
                       textValue:(NSString *)textValue;
 
 @end
 
-@interface MKCIFilterByRawDataCell : MKBaseCell
+@interface MKFilterByRawDataCell : MKBaseCell
 
-@property (nonatomic, strong)MKCIFilterByRawDataCellModel *dataModel;
+@property (nonatomic, strong)MKFilterByRawDataCellModel *dataModel;
 
-@property (nonatomic, weak)id <MKCIFilterByRawDataCellDelegate>delegate;
+@property (nonatomic, weak)id <MKFilterByRawDataCellDelegate>delegate;
 
-+ (MKCIFilterByRawDataCell *)initCellWithTableView:(UITableView *)tableView;
++ (MKFilterByRawDataCell *)initCellWithTableView:(UITableView *)tableView;
 
 @end
 

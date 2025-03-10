@@ -22,14 +22,14 @@
 #import "MKNormalSliderCell.h"
 #import "MKTableSectionLineHeader.h"
 
-#import "MKCIFilterNormalTextFieldCell.h"
+#import "MKFilterNormalTextFieldCell.h"
 
 #import "MKCIBleScannerFilterModel.h"
 
 @interface MKCIBleScannerFilterController ()<UITableViewDelegate,
 UITableViewDataSource,
 MKNormalSliderCellDelegate,
-MKCIFilterNormalTextFieldCellDelegate>
+MKFilterNormalTextFieldCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 
@@ -114,7 +114,7 @@ MKCIFilterNormalTextFieldCellDelegate>
         cell.delegate = self;
         return cell;
     }
-    MKCIFilterNormalTextFieldCell *cell = [MKCIFilterNormalTextFieldCell initCellWithTableView:tableView];
+    MKFilterNormalTextFieldCell *cell = [MKFilterNormalTextFieldCell initCellWithTableView:tableView];
     cell.dataModel = self.section1List[indexPath.row];
     cell.delegate = self;
     return cell;
@@ -134,20 +134,20 @@ MKCIFilterNormalTextFieldCellDelegate>
     }
 }
 
-#pragma mark - MKCIFilterNormalTextFieldCellDelegate
+#pragma mark - MKFilterNormalTextFieldCellDelegate
 
-- (void)mk_ci_filterNormalTextFieldValueChanged:(NSString *)text index:(NSInteger)index {
+- (void)mk_filterNormalTextFieldValueChanged:(NSString *)text index:(NSInteger)index {
     if (index == 0) {
         //macAddress
         self.dataModel.macAddress = text;
-        MKCIFilterNormalTextFieldCellModel *cellModel = self.section1List[0];
+        MKFilterNormalTextFieldCellModel *cellModel = self.section1List[0];
         cellModel.textFieldValue = text;
         return;
     }
     if (index == 1) {
         //ADV Name
         self.dataModel.advName = text;
-        MKCIFilterNormalTextFieldCellModel *cellModel = self.section1List[1];
+        MKFilterNormalTextFieldCellModel *cellModel = self.section1List[1];
         cellModel.textFieldValue = text;
         return;
     }
@@ -204,7 +204,7 @@ MKCIFilterNormalTextFieldCellDelegate>
 }
 
 - (void)loadSection1Datas {
-    MKCIFilterNormalTextFieldCellModel *cellModel1 = [[MKCIFilterNormalTextFieldCellModel alloc] init];
+    MKFilterNormalTextFieldCellModel *cellModel1 = [[MKFilterNormalTextFieldCellModel alloc] init];
     cellModel1.index = 0;
     cellModel1.msg = @"Filter by MAC Address";
     cellModel1.maxLength = 12;
@@ -213,7 +213,7 @@ MKCIFilterNormalTextFieldCellDelegate>
     cellModel1.textFieldValue = self.dataModel.macAddress;
     [self.section1List addObject:cellModel1];
     
-    MKCIFilterNormalTextFieldCellModel *cellModel2 = [[MKCIFilterNormalTextFieldCellModel alloc] init];
+    MKFilterNormalTextFieldCellModel *cellModel2 = [[MKFilterNormalTextFieldCellModel alloc] init];
     cellModel2.index = 1;
     cellModel2.msg = @"Filter by ADV Name";
     cellModel2.maxLength = 20;

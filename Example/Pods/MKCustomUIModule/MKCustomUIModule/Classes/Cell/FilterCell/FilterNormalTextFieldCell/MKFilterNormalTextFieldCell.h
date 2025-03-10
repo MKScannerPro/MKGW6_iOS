@@ -1,9 +1,9 @@
 //
-//  MKCIFilterNormalTextFieldCell.h
-//  MKGatewaySix_Example
+//  MKFilterNormalTextFieldCell.h
+//  MKCustomUIModule_Example
 //
-//  Created by aa on 2023/11/15..
-//  Copyright © 2023 aadyx2007@163.com. All rights reserved.
+//  Created by aa on 2024/1/9.
+//  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
 #import <MKBaseModuleLibrary/MKBaseCell.h>
@@ -12,7 +12,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKCIFilterNormalTextFieldCellModel : NSObject
+@interface MKFilterNormalTextFieldCellModel : NSObject
 
 @property (nonatomic, assign)NSInteger index;
 
@@ -33,19 +33,19 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@protocol MKCIFilterNormalTextFieldCellDelegate <NSObject>
+@protocol MKFilterNormalTextFieldCellDelegate <NSObject>
 
-- (void)mk_ci_filterNormalTextFieldValueChanged:(NSString *)text index:(NSInteger)index;
+- (void)mk_filterNormalTextFieldValueChanged:(NSString *)text index:(NSInteger)index;
 
 @end
 
-@interface MKCIFilterNormalTextFieldCell : MKBaseCell
+@interface MKFilterNormalTextFieldCell : MKBaseCell
 
-@property (nonatomic, strong)MKCIFilterNormalTextFieldCellModel *dataModel;
+@property (nonatomic, strong)MKFilterNormalTextFieldCellModel *dataModel;
 
-@property (nonatomic, weak)id <MKCIFilterNormalTextFieldCellDelegate>delegate;
+@property (nonatomic, weak)id <MKFilterNormalTextFieldCellDelegate>delegate;
 
-+ (MKCIFilterNormalTextFieldCell *)initCellWithTableView:(UITableView *)tableView;
++ (MKFilterNormalTextFieldCell *)initCellWithTableView:(UITableView *)tableView;
 
 @end
 

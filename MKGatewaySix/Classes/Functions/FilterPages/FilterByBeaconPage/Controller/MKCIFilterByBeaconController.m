@@ -24,17 +24,17 @@
 
 #import "MKCIDeviceModel.h"
 
-#import "MKCIFilterBeaconCell.h"
+#import "MKFilterBeaconCell.h"
 
-#import "MKCIFilterNormalTextFieldCell.h"
+#import "MKFilterNormalTextFieldCell.h"
 
 #import "MKCIFilterByBeaconModel.h"
 
 @interface MKCIFilterByBeaconController ()<UITableViewDelegate,
 UITableViewDataSource,
 mk_textSwitchCellDelegate,
-MKCIFilterNormalTextFieldCellDelegate,
-MKCIFilterBeaconCellDelegate>
+MKFilterNormalTextFieldCellDelegate,
+MKFilterBeaconCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 
@@ -105,12 +105,12 @@ MKCIFilterBeaconCellDelegate>
         return cell;
     }
     if (indexPath.section == 1) {
-        MKCIFilterNormalTextFieldCell *cell = [MKCIFilterNormalTextFieldCell initCellWithTableView:tableView];
+        MKFilterNormalTextFieldCell *cell = [MKFilterNormalTextFieldCell initCellWithTableView:tableView];
         cell.dataModel = self.section1List[indexPath.row];
         cell.delegate = self;
         return cell;
     }
-    MKCIFilterBeaconCell *cell = [MKCIFilterBeaconCell initCellWithTableView:tableView];
+    MKFilterBeaconCell *cell = [MKFilterBeaconCell initCellWithTableView:tableView];
     cell.dataModel = self.section2List[indexPath.row];
     cell.delegate = self;
     return cell;
@@ -130,20 +130,20 @@ MKCIFilterBeaconCellDelegate>
     }
 }
 
-#pragma mark - MKCIFilterNormalTextFieldCellDelegate
-- (void)mk_ci_filterNormalTextFieldValueChanged:(NSString *)text index:(NSInteger)index {
+#pragma mark - MKFilterNormalTextFieldCellDelegate
+- (void)mk_filterNormalTextFieldValueChanged:(NSString *)text index:(NSInteger)index {
     if (index == 0) {
         //iBeacon UUID
         self.dataModel.uuid = text;
-        MKCIFilterNormalTextFieldCellModel *cellModel = self.section1List[0];
+        MKFilterNormalTextFieldCellModel *cellModel = self.section1List[0];
         cellModel.textFieldValue = text;
         return;
     }
 }
 
-#pragma mark - MKCIFilterBeaconCellDelegate
-- (void)mk_ci_beaconMinValueChanged:(NSString *)value index:(NSInteger)index {
-    MKCIFilterBeaconCellModel *cellModel = self.section2List[index];
+#pragma mark - MKFilterBeaconCellDelegate
+- (void)mk_beaconMinValueChanged:(NSString *)value index:(NSInteger)index {
+    MKFilterBeaconCellModel *cellModel = self.section2List[index];
     cellModel.minValue = value;
     if (index == 0) {
         //Major
@@ -157,8 +157,8 @@ MKCIFilterBeaconCellDelegate>
     }
 }
 
-- (void)mk_ci_beaconMaxValueChanged:(NSString *)value index:(NSInteger)index {
-    MKCIFilterBeaconCellModel *cellModel = self.section2List[index];
+- (void)mk_beaconMaxValueChanged:(NSString *)value index:(NSInteger)index {
+    MKFilterBeaconCellModel *cellModel = self.section2List[index];
     cellModel.maxValue = value;
     if (index == 0) {
         //Major
@@ -225,7 +225,7 @@ MKCIFilterBeaconCellDelegate>
 }
 
 - (void)loadSection1Datas {
-    MKCIFilterNormalTextFieldCellModel *cellModel = [[MKCIFilterNormalTextFieldCellModel alloc] init];
+    MKFilterNormalTextFieldCellModel *cellModel = [[MKFilterNormalTextFieldCellModel alloc] init];
     cellModel.index = 0;
     if (self.pageType == mk_ci_filterByBeaconPageType_beacon) {
         cellModel.msg = @"iBeacon UUID";
@@ -242,13 +242,13 @@ MKCIFilterBeaconCellDelegate>
 }
 
 - (void)loadSection2Datas {
-    MKCIFilterBeaconCellModel *cellModel1 = [[MKCIFilterBeaconCellModel alloc] init];
+    MKFilterBeaconCellModel *cellModel1 = [[MKFilterBeaconCellModel alloc] init];
     cellModel1.index = 0;
     cellModel1.minValue = self.dataModel.minMajor;
     cellModel1.maxValue = self.dataModel.maxMajor;
     [self.section2List addObject:cellModel1];
     
-    MKCIFilterBeaconCellModel *cellModel2 = [[MKCIFilterBeaconCellModel alloc] init];
+    MKFilterBeaconCellModel *cellModel2 = [[MKFilterBeaconCellModel alloc] init];
     cellModel2.index = 1;
     cellModel2.minValue = self.dataModel.minMinor;
     cellModel2.maxValue = self.dataModel.maxMinor;

@@ -59,7 +59,7 @@
 		709FCDDC8E4B327C3F6CC2FA /* Pods-MKGatewaySix_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MKGatewaySix_Example.debug.xcconfig"; path = "Target Support Files/Pods-MKGatewaySix_Example/Pods-MKGatewaySix_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		71719F9E1E33DC2100824A3D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		DE75EFC78D715BA0670C0A92 /* Pods-MKGatewaySix_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MKGatewaySix_Example.release.xcconfig"; path = "Target Support Files/Pods-MKGatewaySix_Example/Pods-MKGatewaySix_Example.release.xcconfig"; sourceTree = "<group>"; };
-		E208DCB2BD173435172C19B5 /* MKGatewaySix.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = MKGatewaySix.podspec; path = ../MKGatewaySix.podspec; sourceTree = "<group>"; };
+		E208DCB2BD173435172C19B5 /* MKGatewaySix.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = MKGatewaySix.podspec; path = ../MKGatewaySix.podspec; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		E3894D82E2977E4F953797C6 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		FC5860946DC22F0B1770BDD4 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
