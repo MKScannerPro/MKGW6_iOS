@@ -348,7 +348,12 @@ MKCIDeviceModelDelegate>
 /// 当前MQTT服务器连接状态发生改变
 - (void)serverManagerStateChanged {
     if ([MKCIMQTTDataManager shared].state == MKCIMQTTSessionManagerStateConnecting) {
-        [self.loadingView showText:@"Connecting..." superView:self.titleLabel animated:YES];
+        UIView *customNavBar = [self valueForKey:@"customNavBar"];
+        if (customNavBar) {
+            [self.loadingView showText:@"Connecting..."
+                             superView:customNavBar
+                              animated:YES];
+        }
         return;
     }
     if ([MKCIMQTTDataManager shared].state == MKCIMQTTSessionManagerStateConnected) {
@@ -453,7 +458,7 @@ MKCIDeviceModelDelegate>
         [self.addView mas_remakeConstraints:^(MASConstraintMaker *make) {
             make.left.mas_equalTo(0);
             make.right.mas_equalTo(0);
-            make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
+            make.top.equalTo(self.view).offset(kTopBarHeight);
             make.bottom.mas_equalTo(self.footerView.mas_top);
         }];
         return;
@@ -463,7 +468,7 @@ MKCIDeviceModelDelegate>
     [self.tableView mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
-        make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
+        make.top.equalTo(self.view).offset(kTopBarHeight);
         make.bottom.mas_equalTo(self.footerView.mas_top);
     }];
     [self.tableView reloadData];
@@ -625,7 +630,7 @@ MKCIDeviceModelDelegate>
     [self.footerView mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
-        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom);
+        make.bottom.equalTo(self.view).offset(-kSafeAreaHeight);
         make.height.mas_equalTo(60.f);
     }];
 }
