@@ -24,7 +24,6 @@ TODO: Add long description of the pod here.
   # ========== Target 层 ==========
   s.subspec 'Target' do |ss|
     ss.source_files = 'MKGatewaySix/Classes/Target/**/*.{h,m}'
-    ss.dependency 'MKBaseModuleLibrary'
     ss.dependency 'MKGatewaySix/Functions'
   end
   
@@ -32,21 +31,17 @@ TODO: Add long description of the pod here.
   s.subspec 'CTMediator' do |ss|
     ss.source_files = 'MKGatewaySix/Classes/CTMediator/**/*.{h,m}'
     ss.dependency 'CTMediator'
-    ss.dependency 'MKBaseModuleLibrary'
   end
   
   # ========== DeviceModel 层 ==========
   s.subspec 'DeviceModel' do |ss|
     ss.source_files = 'MKGatewaySix/Classes/DeviceModel/**/*.{h,m}'
-    ss.dependency 'MKBaseModuleLibrary'
     ss.dependency 'MKGatewaySix/SDK/MQTT'
   end
   
   # ========== Expand 层 ==========
   s.subspec 'Expand' do |ss|
     ss.source_files = 'MKGatewaySix/Classes/Expand/**/*.{h,m}'
-    ss.dependency 'MKBaseModuleLibrary'
-    ss.dependency 'MKCustomUIModule'
     ss.dependency 'MKGatewaySix/SDK/BLE'
     ss.dependency 'MKGatewaySix/SDK/MQTT'
     ss.dependency 'MKGatewaySix/DeviceModel'
@@ -65,7 +60,6 @@ TODO: Add long description of the pod here.
     
     ss.subspec 'MQTT' do |sss|
       sss.source_files = 'MKGatewaySix/Classes/SDK/MQTT/**/*.{h,m}'
-      sss.dependency 'MKBaseModuleLibrary'
       sss.dependency 'MKBaseMQTTModule'
     end
     
