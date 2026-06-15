@@ -39,9 +39,6 @@
       "name": "Target",
       "source_files": "MKGatewaySix/Classes/Target/**/*.{h,m}",
       "dependencies": {
-        "MKBaseModuleLibrary": [
-
-        ],
         "MKGatewaySix/Functions": [
 
         ]
@@ -53,9 +50,6 @@
       "dependencies": {
         "CTMediator": [
 
-        ],
-        "MKBaseModuleLibrary": [
-
         ]
       }
     },
@@ -63,9 +57,6 @@
       "name": "DeviceModel",
       "source_files": "MKGatewaySix/Classes/DeviceModel/**/*.{h,m}",
       "dependencies": {
-        "MKBaseModuleLibrary": [
-
-        ],
         "MKGatewaySix/SDK/MQTT": [
 
         ]
@@ -75,12 +66,6 @@
       "name": "Expand",
       "source_files": "MKGatewaySix/Classes/Expand/**/*.{h,m}",
       "dependencies": {
-        "MKBaseModuleLibrary": [
-
-        ],
-        "MKCustomUIModule": [
-
-        ],
         "MKGatewaySix/SDK/BLE": [
 
         ],
@@ -117,9 +102,6 @@
           "name": "MQTT",
           "source_files": "MKGatewaySix/Classes/SDK/MQTT/**/*.{h,m}",
           "dependencies": {
-            "MKBaseModuleLibrary": [
-
-            ],
             "MKBaseMQTTModule": [
 
             ]
