@@ -1,6 +1,0 @@
-framework module MKGatewaySix {
-  umbrella header "MKGatewaySix-umbrella.h"
-
-  export *
-  module * { export * }
-}
