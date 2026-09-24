@@ -1,0 +1,560 @@
+PODS:
+  - CircleProgressBar (0.32)
+  - CTMediator (48)
+  - FMDB (2.7.12):
+    - FMDB/standard (= 2.7.12)
+  - FMDB/Core (2.7.12)
+  - FMDB/standard (2.7.12):
+    - FMDB/Core
+  - libxlsxwriter (1.1.9)
+  - Masonry (1.1.0)
+  - MJRefresh (3.7.9)
+  - MKBaseBleModule (1.1.5)
+  - MKBaseModuleLibrary (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base (= 2.2.8)
+    - MKBaseModuleLibrary/Category (= 2.2.8)
+    - MKBaseModuleLibrary/Defines (= 2.2.8)
+    - MKBaseModuleLibrary/Tools (= 2.2.8)
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/Controller (= 2.2.8)
+    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.8)
+    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View (= 2.2.8)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/Controller (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/NavigationBar
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/NavigationController (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View/NavigationBar (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.8)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/NavigationBar (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/TableView (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Category (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Defines
+    - MKBaseModuleLibrary/Tools/MKClassInfo
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Defines (2.2.8):
+    - Masonry (~> 1.1)
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Tools (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Defines
+    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.8)
+    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.8)
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.8):
+    - libxlsxwriter (~> 1.1.7)
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Defines
+    - SSZipArchive (~> 2.4.0)
+    - Toast (~> 4.1)
+  - MKBaseMQTTModule (0.0.9):
+    - MKBaseMQTTModule/MQTT (= 0.0.9)
+    - MKBaseMQTTModule/MQTTClient (= 0.0.9)
+    - MKBaseMQTTModule/NetworkManager (= 0.0.9)
+  - MKBaseMQTTModule/MQTT (0.0.9):
+    - MKBaseMQTTModule/MQTTClient
+  - MKBaseMQTTModule/MQTTClient (0.0.9)
+  - MKBaseMQTTModule/NetworkManager (0.0.9)
+  - MKCustomUIModule (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Cell (= 2.1.10)
+    - MKCustomUIModule/Controller (= 2.1.10)
+    - MKCustomUIModule/MQTTServerView (= 2.1.10)
+    - MKCustomUIModule/UIAdopter (= 2.1.10)
+    - MKCustomUIModule/View (= 2.1.10)
+  - MKCustomUIModule/Cell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Cell/FilterCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell (= 2.1.10)
+  - MKCustomUIModule/Cell/FilterCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Cell/FilterCell/FilterBeaconCell (= 2.1.10)
+    - MKCustomUIModule/Cell/FilterCell/FilterByRawDataCell (= 2.1.10)
+    - MKCustomUIModule/Cell/FilterCell/FilterEditSectionHeaderView (= 2.1.10)
+    - MKCustomUIModule/Cell/FilterCell/FilterNormalTextFieldCell (= 2.1.10)
+  - MKCustomUIModule/Cell/FilterCell/FilterBeaconCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/UIAdopter
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/Cell/FilterCell/FilterByRawDataCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/Cell/FilterCell/FilterEditSectionHeaderView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/FilterCell/FilterNormalTextFieldCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/UIAdopter
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/Cell/LoRaCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Cell/LoRaCell/MKAdvancedSettingCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKFilterConditionCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKFilterDataCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKFilterRawAdvDataCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKLoRaSettingCHCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKMeasureTxPowerCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKMixedChoiceCell (= 2.1.10)
+    - MKCustomUIModule/Cell/LoRaCell/MKRawAdvDataOperationCell (= 2.1.10)
+  - MKCustomUIModule/Cell/LoRaCell/MKAdvancedSettingCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/LoRaCell/MKFilterConditionCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/UIAdopter
+    - MKCustomUIModule/View/MKPickerView
+  - MKCustomUIModule/Cell/LoRaCell/MKFilterDataCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/Cell/LoRaCell/MKFilterRawAdvDataCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/Cell/LoRaCell/MKLoRaSettingCHCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKPickerView
+  - MKCustomUIModule/Cell/LoRaCell/MKMeasureTxPowerCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/UIAdopter
+    - MKCustomUIModule/View/MKSlider
+  - MKCustomUIModule/Cell/LoRaCell/MKMixedChoiceCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/LoRaCell/MKRawAdvDataOperationCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/NormalCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Cell/NormalCell/MKButtonMsgCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKDeviceInfoCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKDeviceInfoDfuCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKNormalSliderCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKNormalTextCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKSettingTextCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKTextButtonCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKTextFieldCell (= 2.1.10)
+    - MKCustomUIModule/Cell/NormalCell/MKTextSwitchCell (= 2.1.10)
+  - MKCustomUIModule/Cell/NormalCell/MKButtonMsgCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/NormalCell/MKDeviceInfoCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/NormalCell/MKDeviceInfoDfuCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/UIAdopter
+  - MKCustomUIModule/Cell/NormalCell/MKNormalSliderCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/UIAdopter
+    - MKCustomUIModule/View/MKSlider
+  - MKCustomUIModule/Cell/NormalCell/MKNormalTextCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/NormalCell/MKSettingTextCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Cell/NormalCell/MKTextButtonCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKPickerView
+  - MKCustomUIModule/Cell/NormalCell/MKTextFieldCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/Cell/NormalCell/MKTextSwitchCell (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Controller (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Controller/CASelectPage (= 2.1.10)
+    - MKCustomUIModule/Controller/MKAboutPage (= 2.1.10)
+    - MKCustomUIModule/Controller/MKTrackerAboutPage (= 2.1.10)
+  - MKCustomUIModule/Controller/CASelectPage (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Controller/CASelectPage/Controller (= 2.1.10)
+  - MKCustomUIModule/Controller/CASelectPage/Controller (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Cell/NormalCell/MKNormalTextCell
+  - MKCustomUIModule/Controller/MKAboutPage (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Controller/MKAboutPage/Controller (= 2.1.10)
+    - MKCustomUIModule/Controller/MKAboutPage/Model (= 2.1.10)
+    - MKCustomUIModule/Controller/MKAboutPage/View (= 2.1.10)
+  - MKCustomUIModule/Controller/MKAboutPage/Controller (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Controller/MKAboutPage/Model
+    - MKCustomUIModule/Controller/MKAboutPage/View
+  - MKCustomUIModule/Controller/MKAboutPage/Model (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/Controller/MKAboutPage/View (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Controller/MKAboutPage/Model
+  - MKCustomUIModule/Controller/MKTrackerAboutPage (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/Controller/MKTrackerAboutPage/Controller (= 2.1.10)
+  - MKCustomUIModule/Controller/MKTrackerAboutPage/Controller (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/MQTTServerView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/MQTTServerView/GeneralParams (= 2.1.10)
+    - MKCustomUIModule/MQTTServerView/SSL (= 2.1.10)
+    - MKCustomUIModule/MQTTServerView/UserCredentials (= 2.1.10)
+  - MKCustomUIModule/MQTTServerView/GeneralParams (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/MQTTServerView/SSL (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/MQTTServerView/UserCredentials (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/UIAdopter (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View
+  - MKCustomUIModule/View (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/HaveRefreshView (= 2.1.10)
+    - MKCustomUIModule/View/MKAlertView (= 2.1.10)
+    - MKCustomUIModule/View/MKHexKeyBoard (= 2.1.10)
+    - MKCustomUIModule/View/MKHudManager (= 2.1.10)
+    - MKCustomUIModule/View/MKPageControl (= 2.1.10)
+    - MKCustomUIModule/View/MKPickerView (= 2.1.10)
+    - MKCustomUIModule/View/MKProgressView (= 2.1.10)
+    - MKCustomUIModule/View/MKSearchButton (= 2.1.10)
+    - MKCustomUIModule/View/MKSearchConditionsView (= 2.1.10)
+    - MKCustomUIModule/View/MKSlider (= 2.1.10)
+    - MKCustomUIModule/View/MKTableSectionHeader (= 2.1.10)
+    - MKCustomUIModule/View/MKTextField (= 2.1.10)
+    - MKCustomUIModule/View/NirKxMenu (= 2.1.10)
+    - MKCustomUIModule/View/WifiAlertView (= 2.1.10)
+  - MKCustomUIModule/View/HaveRefreshView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKAlertView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKCustomUIModule/View/MKHexKeyBoard (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKHudManager (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKPageControl (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKPickerView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKProgressView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKSearchButton (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKSearchConditionsView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKSlider
+  - MKCustomUIModule/View/MKSlider (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKTableSectionHeader (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/MKTextField (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/NirKxMenu (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+  - MKCustomUIModule/View/WifiAlertView (2.1.10):
+    - CircleProgressBar (~> 0.2)
+    - Masonry (~> 1.1.0)
+    - MJRefresh (~> 3.7.5)
+    - MKBaseModuleLibrary
+    - MKCustomUIModule/View/MKTextField
+  - MKGatewaySix (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewaySix/CTMediator (= 0.0.1)
+    - MKGatewaySix/DeviceModel (= 0.0.1)
+    - MKGatewaySix/Expand (= 0.0.1)
+    - MKGatewaySix/Functions (= 0.0.1)
+    - MKGatewaySix/SDK (= 0.0.1)
+    - MKGatewaySix/Target (= 0.0.1)
+    - MLInputDodger
+  - MKGatewaySix/CTMediator (0.0.1):
+    - CTMediator
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKGatewaySix/DeviceModel (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewaySix/SDK/MQTT
+    - MLInputDodger
+  - MKGatewaySix/Expand (0.0.1):
+    - FMDB
+    - libxlsxwriter
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewaySix/DeviceModel
+    - MKGatewaySix/SDK/BLE
+    - MKGatewaySix/SDK/MQTT
+    - MLInputDodger
+    - SSZipArchive
+  - MKGatewaySix/Functions (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewaySix/CTMediator
+    - MKGatewaySix/DeviceModel
+    - MKGatewaySix/Expand
+    - MKGatewaySix/SDK
+    - MLInputDodger
+  - MKGatewaySix/SDK (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewaySix/SDK/BLE (= 0.0.1)
+    - MKGatewaySix/SDK/MQTT (= 0.0.1)
+    - MLInputDodger
+  - MKGatewaySix/SDK/BLE (0.0.1):
+    - MKBaseBleModule
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKGatewaySix/SDK/MQTT (0.0.1):
+    - MKBaseModuleLibrary
+    - MKBaseMQTTModule
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKGatewaySix/Target (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewaySix/Functions
+    - MLInputDodger
+  - MLInputDodger (1.5.2)
+  - SSZipArchive (2.4.3)
+  - Toast (4.1.1)
+
+DEPENDENCIES:
+  - MKGatewaySix (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - CircleProgressBar
+    - CTMediator
+    - FMDB
+    - libxlsxwriter
+    - Masonry
+    - MJRefresh
+    - MKBaseBleModule
+    - MKBaseModuleLibrary
+    - MKBaseMQTTModule
+    - MKCustomUIModule
+    - MLInputDodger
+    - SSZipArchive
+    - Toast
+
+EXTERNAL SOURCES:
+  MKGatewaySix:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  CircleProgressBar: 3920079be5224b62b3d9ed6eeb23ac01c835b681
+  CTMediator: 3f3578b525b3a46a7a2f92a99922ec40363f4269
+  FMDB: 728731dd336af3936ce00f91d9d8495f5718a0e6
+  libxlsxwriter: b013eaa467bbf24336b71b6cac15a6fbaf4e613b
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
+  MKBaseBleModule: 68d556f6256df48d3764bc67f8c68193d9f88cca
+  MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
+  MKBaseMQTTModule: 6a934ccf507e0eb807ef8f8a74dacd5d60216834
+  MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
+  MKGatewaySix: 4666dec41951b90afef33ef5ccec87858353ad5c
+  MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+  Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
+
+PODFILE CHECKSUM: 6f7a405a1281431e1ccfa6a013aa7dbf4634766c
+
+COCOAPODS: 1.16.2
