@@ -6,7 +6,8 @@
 //  Copyright © 2023 aadyx2007@163.com. All rights reserved.
 //
 
-#import <MKBaseModuleLibrary/MKBaseCell.h>
+#import <UIKit/UIKit.h>
+#import "MKBaseCell.h"
 
 NS_ASSUME_NONNULL_BEGIN
 

@@ -19,7 +19,7 @@
 #import "MKCustomUIAdopter.h"
 #import "MKAlertView.h"
 
-#import "MKNetworkManager.h"
+#import "NetworkManager/MKNetworkManager.h"
 
 #import "MKCIDeviceModeManager.h"
 #import "MKCIDeviceModel.h"

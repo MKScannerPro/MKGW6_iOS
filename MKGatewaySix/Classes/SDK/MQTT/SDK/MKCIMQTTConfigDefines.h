@@ -1,3 +1,5 @@
+#ifndef MKCIMQTTConfigDefines_h
+#define MKCIMQTTConfigDefines_h
 
 typedef NS_ENUM(NSInteger, mk_ci_keyResetType) {
     mk_ci_keyResetType_powerOnOneMin,     //Press in 1 min after powered
@@ -294,3 +296,5 @@ typedef NS_ENUM(NSInteger, mk_ci_PHYMode) {
 @property (nonatomic, assign)NSInteger txPower;
 
 @end
+
+#endif /* MKCIMQTTConfigDefines_h */

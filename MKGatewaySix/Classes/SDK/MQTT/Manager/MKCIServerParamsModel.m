@@ -8,8 +8,8 @@
 
 #import "MKCIServerParamsModel.h"
 
-#import "MKMQTTServerSDKDefines.h"
-#import "MKMQTTServerSDKAdopter.h"
+#import "MQTT/MKMQTTServerSDKDefines.h"
+#import "MQTT/MKMQTTServerSDKAdopter.h"
 
 static NSString *const fileName = @"MKCIServerParams.txt";
 

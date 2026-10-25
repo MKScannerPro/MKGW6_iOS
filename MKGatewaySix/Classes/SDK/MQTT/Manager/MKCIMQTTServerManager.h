@@ -8,7 +8,7 @@
 
 #import <Foundation/Foundation.h>
 
-#import <MKBaseMQTTModule/MKMQTTServerManager.h>
+#import "MQTT/MKMQTTServerManager.h"
 
 #import "MKCIServerConfigDefines.h"
 

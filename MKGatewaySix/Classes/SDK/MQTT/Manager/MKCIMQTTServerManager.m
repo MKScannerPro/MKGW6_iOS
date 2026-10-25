@@ -10,13 +10,13 @@
 
 #import "MQTTClient.h"
 
-#import "MKMQTTServerLogManager.h"
+#import "MQTT/MKMQTTServerLogManager.h"
 
 #import "MKMacroDefines.h"
 
-#import "MKMQTTServerSDKDefines.h"
+#import "MQTT/MKMQTTServerSDKDefines.h"
 
-#import "MKNetworkManager.h"
+#import "NetworkManager/MKNetworkManager.h"
 
 #import "MKCIServerParamsModel.h"
 
