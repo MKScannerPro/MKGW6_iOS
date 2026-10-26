@@ -1,0 +1,1 @@
+../Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View/MKCIBleWifiSettingsCertCell.h

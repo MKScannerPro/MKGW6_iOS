@@ -1,0 +1,1 @@
+../Functions/AddDeviceModules/ParamsModel/MKCIDeviceMQTTParamsModel.h

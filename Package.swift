@@ -16,8 +16,6 @@ let package = Package(
             .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
             .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseMQTTModule.git", from: "0.0.11"),
             .package(url: "https://github.com/ccgus/fmdb.git", from: "2.7.0"),
-            .package(url: "https://github.com/jmcnamara/libxlsxwriter.git", from: "1.1.0"),
-            .package(url: "https://github.com/ZipArchive/ZipArchive.git", from: "2.5.0"),
     ],
     targets: [
         .target(
@@ -47,14 +45,12 @@ let package = Package(
                     "MKBaseModuleLibrary",
                     "MKCustomUIModule",
                     .product(name: "FMDB", package: "fmdb"),
-                    .product(name: "libxlsxwriter", package: "libxlsxwriter"),
-                    .product(name: "ZipArchive", package: "ziparchive"),
             ],
             path: "MKGatewaySix",
             exclude: ["Classes/SDK"],
             sources: ["Classes"],
             resources: [.process("Assets")],
-            publicHeadersPath: "Classes",
+            publicHeadersPath: "Classes/PublicHeaders",
             cSettings: [
                 .headerSearchPath("Classes/CTMediator"),
                 .headerSearchPath("Classes/DeviceModel"),
@@ -224,11 +220,10 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/SettingPages/SettingPage"),
                 .headerSearchPath("Classes/Functions/SettingPages/SettingPage/Controller"),
                 .headerSearchPath("Classes/Functions/SettingPages/SettingPage/Model"),
-                .headerSearchPath("Classes/SDK"),
-                .headerSearchPath("Classes/SDK/BLE"),
-                .headerSearchPath("Classes/SDK/MQTT"),
-                .headerSearchPath("Classes/SDK/MQTT/Manager"),
-                .headerSearchPath("Classes/SDK/MQTT/SDK"),
+
+
+
+
                 .headerSearchPath("Classes/Target"),
             ],
             linkerSettings: [
