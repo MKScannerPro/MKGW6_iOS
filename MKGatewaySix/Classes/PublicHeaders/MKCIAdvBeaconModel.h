@@ -1,1 +1,0 @@
-../Functions/SettingPages/NormalSettings/AdvBeaconPage/Model/MKCIAdvBeaconModel.h

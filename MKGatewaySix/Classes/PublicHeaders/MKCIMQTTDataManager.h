@@ -1,1 +1,0 @@
-../SDK/MQTT/SDK/MKCIMQTTDataManager.h

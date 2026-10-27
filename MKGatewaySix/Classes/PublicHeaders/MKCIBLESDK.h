@@ -1,1 +1,0 @@
-../SDK/BLE/MKCIBLESDK.h

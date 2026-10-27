@@ -1,1 +1,0 @@
-../SDK/MQTT/Manager/MKCIServerParamsModel.h

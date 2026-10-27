@@ -1,1 +1,0 @@
-../Functions/SettingPages/NormalSettings/CommunicatePage/Model/MKCICommunicateModel.h

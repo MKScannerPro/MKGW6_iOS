@@ -1,1 +1,0 @@
-../Functions/AddDeviceModules/Pages/BleDeviceInfoPage/Model/MKCIBleDeviceInfoModel.h
