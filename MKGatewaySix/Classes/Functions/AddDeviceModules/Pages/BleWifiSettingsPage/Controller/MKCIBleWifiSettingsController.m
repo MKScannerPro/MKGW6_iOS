@@ -32,7 +32,7 @@
 
 #import "MKCIBleWifiSettingsModel.h"
 
-#include "MKCIBleWifiSettingsCertCell.h"
+#import "MKScannerBleWifiSettingsCertCell.h"
 
 static NSString *const noteMsg = @"Please note the CA certificate is required, the client certificate and client key are optional.";
 
@@ -41,7 +41,7 @@ UITableViewDataSource,
 MKTextButtonCellDelegate,
 MKTextFieldCellDelegate,
 mk_textSwitchCellDelegate,
-MKCIBleWifiSettingsCertCellDelegate,
+MKScannerBleWifiSettingsCertCellDelegate,
 MKCAFileSelectControllerDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
@@ -305,8 +305,8 @@ MKCAFileSelectControllerDelegate>
     }
 }
 
-#pragma mark - MKCIBleWifiSettingsCertCellDelegate
-- (void)ci_bleWifiSettingsCertPressed:(NSInteger)index {
+#pragma mark - MKScannerBleWifiSettingsCertCellDelegate
+- (void)mk_scanner_bleWifiSettingsCertPressed:(NSInteger)index {
     if (index == 0) {
         //CA certificate
         MKCAFileSelectController *vc = [[MKCAFileSelectController alloc] init];
@@ -338,7 +338,7 @@ MKCAFileSelectControllerDelegate>
     if (certType == mk_caCertSelPage) {
         //CA certificate
         self.dataModel.caFileName = certName;
-        MKCIBleWifiSettingsCertCellModel *cellModel = self.section9List[0];
+        MKScannerBleWifiSettingsCertCellModel *cellModel = self.section9List[0];
         cellModel.fileName = certName;
         [self.tableView mk_reloadSection:9 withRowAnimation:UITableViewRowAnimationNone];
         return;
@@ -346,7 +346,7 @@ MKCAFileSelectControllerDelegate>
     if (certType == mk_clientCertSelPage) {
         //Client certificate
         self.dataModel.clientCertName = certName;
-        MKCIBleWifiSettingsCertCellModel *cellModel = self.section10List[0];
+        MKScannerBleWifiSettingsCertCellModel *cellModel = self.section10List[0];
         cellModel.fileName = certName;
         [self.tableView mk_reloadSection:10 withRowAnimation:UITableViewRowAnimationNone];
         return;
@@ -354,7 +354,7 @@ MKCAFileSelectControllerDelegate>
     if (certType == mk_clientKeySelPage) {
         //Client key
         self.dataModel.clientKeyName = certName;
-        MKCIBleWifiSettingsCertCellModel *cellModel = self.section11List[0];
+        MKScannerBleWifiSettingsCertCellModel *cellModel = self.section11List[0];
         cellModel.fileName = certName;
         [self.tableView mk_reloadSection:11 withRowAnimation:UITableViewRowAnimationNone];
         return;
@@ -582,21 +582,21 @@ MKCAFileSelectControllerDelegate>
     }
     if (indexPath.section == 9) {
         //CA certificate.
-        MKCIBleWifiSettingsCertCell *cell = [MKCIBleWifiSettingsCertCell initCellWithTableView:self.tableView];
+        MKScannerBleWifiSettingsCertCell *cell = [MKScannerBleWifiSettingsCertCell initCellWithTableView:self.tableView];
         cell.dataModel = self.section9List[indexPath.row];
         cell.delegate = self;
         return cell;
     }
     if (indexPath.section == 10) {
         //Client certificate.TLS特有
-        MKCIBleWifiSettingsCertCell *cell = [MKCIBleWifiSettingsCertCell initCellWithTableView:self.tableView];
+        MKScannerBleWifiSettingsCertCell *cell = [MKScannerBleWifiSettingsCertCell initCellWithTableView:self.tableView];
         cell.dataModel = self.section10List[indexPath.row];
         cell.delegate = self;
         return cell;
     }
     if (indexPath.section == 11) {
         //CA certificate
-        MKCIBleWifiSettingsCertCell *cell = [MKCIBleWifiSettingsCertCell initCellWithTableView:self.tableView];
+        MKScannerBleWifiSettingsCertCell *cell = [MKScannerBleWifiSettingsCertCell initCellWithTableView:self.tableView];
         cell.dataModel = self.section11List[indexPath.row];
         cell.delegate = self;
         return cell;
@@ -752,7 +752,7 @@ MKCAFileSelectControllerDelegate>
 }
 
 - (void)loadSection9Datas {
-    MKCIBleWifiSettingsCertCellModel *cellModel = [[MKCIBleWifiSettingsCertCellModel alloc] init];
+    MKScannerBleWifiSettingsCertCellModel *cellModel = [[MKScannerBleWifiSettingsCertCellModel alloc] init];
     cellModel.index = 0;
     cellModel.msg = @"CA certificate";
     cellModel.fileName = self.dataModel.caFileName;
@@ -760,7 +760,7 @@ MKCAFileSelectControllerDelegate>
 }
 
 - (void)loadSection10Datas {
-    MKCIBleWifiSettingsCertCellModel *cellModel = [[MKCIBleWifiSettingsCertCellModel alloc] init];
+    MKScannerBleWifiSettingsCertCellModel *cellModel = [[MKScannerBleWifiSettingsCertCellModel alloc] init];
     cellModel.index = 1;
     cellModel.msg = @"Client certificate";
     cellModel.fileName = self.dataModel.clientCertName;
@@ -768,7 +768,7 @@ MKCAFileSelectControllerDelegate>
 }
 
 - (void)loadSection11Datas {
-    MKCIBleWifiSettingsCertCellModel *cellModel = [[MKCIBleWifiSettingsCertCellModel alloc] init];
+    MKScannerBleWifiSettingsCertCellModel *cellModel = [[MKScannerBleWifiSettingsCertCellModel alloc] init];
     cellModel.index = 2;
     cellModel.msg = @"Client key";
     cellModel.fileName = self.dataModel.clientKeyName;

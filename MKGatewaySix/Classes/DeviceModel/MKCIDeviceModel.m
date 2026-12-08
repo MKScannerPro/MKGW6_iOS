@@ -8,6 +8,8 @@
 
 #import "MKCIDeviceModel.h"
 
+#import "MKScannerDeviceDBConfig.h"
+
 #import "MKMacroDefines.h"
 
 #import "MKCIMQTTDataManager.h"
@@ -98,6 +100,18 @@ NSString *const MKCIDeviceModelOfflineNotification = @"MKCIDeviceModelOfflineNot
         return [MKCIMQTTDataManager shared].serverParams.subscribeTopic;
     }
     return self.publishedTopic;
+}
+
++ (MKScannerDeviceDBConfig *)dbConfig {
+    static MKScannerDeviceDBConfig *config = nil;
+    static dispatch_once_t onceToken;
+    dispatch_once(&onceToken, ^{
+        config = [MKScannerDeviceDBConfig configWithDBName:@"CIDeviceDB"
+                                                tableName:@"CIDeviceTable"
+                                              deviceClass:[MKCIDeviceModel class]
+                                             extraColumns:@[@"networkType", @"lwtStatus", @"lwtTopic"]];
+    });
+    return config;
 }
 
 @end

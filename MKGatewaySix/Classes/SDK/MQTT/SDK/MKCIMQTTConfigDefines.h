@@ -1,3 +1,5 @@
+#import <Foundation/Foundation.h>
+
 #ifndef MKCIMQTTConfigDefines_h
 #define MKCIMQTTConfigDefines_h
 

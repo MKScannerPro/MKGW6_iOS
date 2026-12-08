@@ -24,7 +24,9 @@
 #import "MKTableSectionLineHeader.h"
 #import "MKAlertView.h"
 
-#import "MKCIDeviceDatabaseManager.h"
+#import "MKScannerDeviceDatabaseManager.h"
+
+#import "MKCIDeviceModel.h"
 
 #import "MKCIDeviceModeManager.h"
 
@@ -36,13 +38,16 @@
 #import "MKCICommunicateController.h"
 #import "MKCIDataReportController.h"
 #import "MKCISystemTimeController.h"
-#import "MKCIAdvBeaconController.h"
+#import "MKScannerBeaconController.h"
+
+#import "MKCIAdvBeaconModel.h"
 #import "MKCIOTAController.h"
 #import "MKCIMqttParamsListController.h"
-#import "MKCIDeviceInfoController.h"
+#import "MKScannerDeviceInfoController.h"
 #import "MKCIResetByButtonController.h"
 
 #import "MKCISettingModel.h"
+#import "MKCIDeviceInfoModel.h"
 
 @interface MKCISettingController ()<UITableViewDelegate,
 UITableViewDataSource>
@@ -137,7 +142,9 @@ UITableViewDataSource>
     }
     if (indexPath.section == 0 && indexPath.row == 6) {
         //Advertise iBeacon
-        MKCIAdvBeaconController *vc = [[MKCIAdvBeaconController alloc] init];
+        MKCIAdvBeaconModel *model = [[MKCIAdvBeaconModel alloc] init];
+        model.supportRssi1m = NO;
+        MKScannerBeaconController *vc = [[MKScannerBeaconController alloc] initWithProtocol:model];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
@@ -161,7 +168,8 @@ UITableViewDataSource>
     }
     if (indexPath.section == 2 && indexPath.row == 0) {
         //Device information
-        MKCIDeviceInfoController *vc = [[MKCIDeviceInfoController alloc] init];
+        MKCIDeviceInfoModel *model = [[MKCIDeviceInfoModel alloc] init];
+        MKScannerDeviceInfoController *vc = [[MKScannerDeviceInfoController alloc] initWithProtocol:model];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
@@ -270,9 +278,10 @@ UITableViewDataSource>
         return;
     }
     [[MKHudManager share] showHUDWithTitle:@"Save..." inView:self.view isPenetration:NO];
-    [MKCIDeviceDatabaseManager updateLocalName:self.localNameAsciiStr
-                                    macAddress:[MKCIDeviceModeManager shared].macAddress
-                                      sucBlock:^{
+    [MKScannerDeviceDatabaseManager updateLocalName:self.localNameAsciiStr
+                                     macAddress:[MKCIDeviceModeManager shared].macAddress
+                                         config:[MKCIDeviceModel dbConfig]
+                                       sucBlock:^{
         [[MKHudManager share] hide];
         [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ci_deviceNameChangedNotification"
                                                             object:nil
@@ -281,7 +290,7 @@ UITableViewDataSource>
                                                               @"deviceName":self.localNameAsciiStr
                                                           }];
     }
-                                   failedBlock:^(NSError * _Nonnull error) {
+                                    failedBlock:^(NSError * _Nonnull error) {
         [[MKHudManager share] hide];
         [self.view showCentralToast:error.userInfo[@"errorInfo"]];
     }];
@@ -316,7 +325,9 @@ UITableViewDataSource>
 
 - (void)removeDevice {
     [[MKHudManager share] showHUDWithTitle:@"Delete..." inView:self.view isPenetration:NO];
-    [MKCIDeviceDatabaseManager deleteDeviceWithMacAddress:[MKCIDeviceModeManager shared].macAddress sucBlock:^{
+    [MKScannerDeviceDatabaseManager deleteDeviceWithMacAddress:[MKCIDeviceModeManager shared].macAddress
+                                                    config:[MKCIDeviceModel dbConfig]
+                                                  sucBlock:^{
         [[MKHudManager share] hide];
         [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ci_deleteDeviceNotification"
                                                             object:nil
