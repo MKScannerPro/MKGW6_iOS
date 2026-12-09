@@ -84,7 +84,6 @@ mk_textSwitchCellDelegate>
     }
     MKTextButtonCell *cell = [MKTextButtonCell initCellWithTableView:tableView];
     cell.dataModel = self.section1List[indexPath.row];
-    cell.delegate = self;
     return cell;
 }
 

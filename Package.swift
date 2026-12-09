@@ -16,7 +16,7 @@ let package = Package(
             .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
             .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseMQTTModule.git", from: "0.0.11"),
             .package(url: "https://github.com/ccgus/fmdb.git", from: "2.7.0"),
-            .package(url: "https://github.com/MOKO-iOS-Base-Library/MKScannerCommonModule.git", from: "0.1.22"),
+            .package(url: "https://github.com/MOKO-iOS-Base-Library/MKScannerCommonModule.git", from: "0.1.23"),
     ],
     targets: [
         .target(

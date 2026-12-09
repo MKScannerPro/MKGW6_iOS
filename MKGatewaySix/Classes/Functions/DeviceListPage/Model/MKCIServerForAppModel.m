@@ -138,7 +138,7 @@
         //本地没有服务器参数
         self.host = @"47.104.81.55";
         self.port = @"1883";
-        NSString *tempID = [NSString stringWithFormat:@"%ld",(long)((1000000 + (arc4random() % 90000000)))];
+        NSString *tempID = [NSString stringWithFormat:@"%ld",(long)(unsigned long)(1000000 + (arc4random() % 90000000))];
         self.clientID = [@"MK_" stringByAppendingString:tempID];
         self.cleanSession = YES;
         self.keepAlive = @"60";
@@ -163,7 +163,7 @@
 }
 
 - (NSString *)fetchClientID {
-    NSString *valueString = [NSString stringWithFormat:@"%1lx",((1000000 + (arc4random() % 90000000)))];
+    NSString *valueString = [NSString stringWithFormat:@"%1lx",(unsigned long)(1000000 + (arc4random() % 90000000))];
     NSInteger needLen = 8 - valueString.length;
     for (NSInteger i = 0; i < needLen; i ++) {
         valueString = [@"0" stringByAppendingString:valueString];

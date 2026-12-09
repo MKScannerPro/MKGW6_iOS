@@ -44,9 +44,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)NSString *networkType;
 
-/// 当前设备的deviceID
-- (NSString *)deviceID;
-
 /// 当前设备的mac地址
 - (NSString *)macAddress;
 

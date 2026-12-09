@@ -306,7 +306,11 @@ static dispatch_once_t onceToken;
     }
     __weak typeof(self) weakSelf = self;
     MKCIMQTTOperation *operation = [[MKCIMQTTOperation alloc] initOperationWithID:taskID macAddress:macAddress commandBlock:^{
-        [[MKScannerMQTTServerManager shared] sendData:data topic:topic sucBlock:nil failedBlock:nil];
+        [[MKScannerMQTTServerManager shared] sendData:data topic:topic sucBlock:^{
+
+        } failedBlock:^(NSError * _Nonnull error) {
+
+        }];
     } completeBlock:^(NSError * _Nonnull error, id  _Nonnull returnData) {
         __strong typeof(self) sself = weakSelf;
         if (error) {

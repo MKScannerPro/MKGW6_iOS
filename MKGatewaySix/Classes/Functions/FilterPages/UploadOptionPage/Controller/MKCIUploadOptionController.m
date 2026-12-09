@@ -106,6 +106,8 @@ MKCIFilterCellDelegate>
 }
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Warc-performSelector-leaks"
     if (indexPath.section == 2) {
         MKNormalTextCellModel *cellModel = self.section2List[indexPath.row];
         if (ValidStr(cellModel.methodName) && [self respondsToSelector:NSSelectorFromString(cellModel.methodName)]) {
@@ -127,6 +129,7 @@ MKCIFilterCellDelegate>
         }
         return;
     }
+#pragma clang diagnostic pop
 }
 
 #pragma mark - UITableViewDataSource

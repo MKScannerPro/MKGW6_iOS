@@ -36,7 +36,7 @@ static NSString *const defaultKeyValueString = @"value:";
     //创建新xlsx文件
     lxw_workbook *workbook = workbook_new([path UTF8String]);
     //创建sheet
-    lxw_sheet *worksheet = workbook_add_worksheet(workbook, NULL);
+    lxw_worksheet *worksheet = workbook_add_worksheet(workbook, NULL);
     
     //设置列宽
     /*
@@ -295,7 +295,7 @@ static NSString *const defaultKeyValueString = @"value:";
     //创建新xlsx文件
     lxw_workbook *workbook = workbook_new([path UTF8String]);
     //创建sheet
-    lxw_sheet *worksheet = workbook_add_worksheet(workbook, NULL);
+    lxw_worksheet *worksheet = workbook_add_worksheet(workbook, NULL);
     
     //设置列宽
     /*

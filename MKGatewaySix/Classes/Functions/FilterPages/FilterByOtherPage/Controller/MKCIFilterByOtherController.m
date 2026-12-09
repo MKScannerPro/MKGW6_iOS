@@ -278,7 +278,7 @@ MKTextButtonCellDelegate>
     NSMutableArray *list = [NSMutableArray array];
     for (NSInteger i = 0; i < self.section1List.count; i ++) {
         MKFilterByRawDataCellModel *cellModel = self.section1List[i];
-        if ((ValidStr(cellModel.maxIndex) && !ValidStr(cellModel.minIndex)) || !ValidStr(cellModel.maxIndex) && ValidStr(cellModel.minIndex)) {
+        if ((ValidStr(cellModel.maxIndex) && !ValidStr(cellModel.minIndex)) || (!ValidStr(cellModel.maxIndex) && ValidStr(cellModel.minIndex))) {
             //不允许一个为空一个不为空，可以都为空
             [self.view showCentralToast:@"Filter by Raw Adv Data Params Error"];
             return;
